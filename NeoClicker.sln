@@ -1,0 +1,28 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NeoClicker", "NeoClicker\NeoClicker.csproj", "{2DFF3C5C-6918-4053-8F00-DF4FAB8C3198}"
+EndProject
+Project("{C38B5606-5E2A-4B10-9908-C2D419C60579}") = "NeoClickerPack", "NeoClickerPack\NeoClickerPack.wapproj", "{D4F0D3A5-BC27-4632-A6FB-18360D84A7BC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2DFF3C5C-6918-4053-8F00-DF4FAB8C3198}.Debug|x64.ActiveCfg = Debug|x64
+		{2DFF3C5C-6918-4053-8F00-DF4FAB8C3198}.Debug|x64.Build.0 = Debug|x64
+		{2DFF3C5C-6918-4053-8F00-DF4FAB8C3198}.Release|x64.ActiveCfg = Release|x64
+		{2DFF3C5C-6918-4053-8F00-DF4FAB8C3198}.Release|x64.Build.0 = Release|x64
+		{D4F0D3A5-BC27-4632-A6FB-18360D84A7BC}.Debug|x64.ActiveCfg = Debug|x64
+		{D4F0D3A5-BC27-4632-A6FB-18360D84A7BC}.Debug|x64.Build.0 = Debug|x64
+		{D4F0D3A5-BC27-4632-A6FB-18360D84A7BC}.Release|x64.ActiveCfg = Release|x64
+		{D4F0D3A5-BC27-4632-A6FB-18360D84A7BC}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+EndGlobal

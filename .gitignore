@@ -1,0 +1,31 @@
+# Visual Studio .gitignore template
+## Build outputs
+[Bb]in/
+[Oo]bj/
+[Log]/
+
+## Visual Studio Cache/Configuration
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Temporary / Publish directories
+NeoClickerMsixPublish/
+
+## Certificates & Private keys (DO NOT COMMIT SENSITIVE FILES)
+*.pfx
+
+## Compiled executables / installers (GitHub Releases should be used instead of source tree)
+NeoClicker_Setup.exe
+NeoClicker_Setup.msix
+NeoClickerInstaller.exe
+NeoClicker.exe
+*.pdb
+*.msix
+*.appx
+
+## Other IDEs
+.idea/
+.vscode/
